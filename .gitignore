@@ -1,0 +1,27 @@
+# Secrets, keys, and local user state
+config/api_keys.json
+config/certs/
+memory/long_term.json
+providers/voices/
+.env
+.env.*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+env/
+build/
+dist/
+
+# OS & editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
